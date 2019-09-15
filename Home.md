@@ -2,6 +2,8 @@ Welcome to the lisk.bike wiki!
 
 
 # Concox BL 10 Lock Info
+
+## SMS commands
 | No. | Function | Command | Reply e.g. | Explanation |
 | ------ | ------ | ------ | ------ | ------ |
 | 1 | Check firmware version | VERSION# | [VERSION]GB100_10_A1D_D23_R0_V09 |  |

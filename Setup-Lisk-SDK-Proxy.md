@@ -2,7 +2,7 @@
 sudo apt update  
 sudo apt install nginx  
 
-# etup ufw  
+# setup ufw  
 sudo ufw app list  
 sudo ufw allow 'Nginx Full'  
 sudo ufw allow OpenSSH  

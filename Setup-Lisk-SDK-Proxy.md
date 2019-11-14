@@ -19,7 +19,8 @@ sudo apt-get install python-certbot-nginx
 sudo certbot --nginx -d brainz.lisk.bike  
 -> check that https welcome page is working  
   
-# setup server block remote proxy instellen for lisk blockchain  
+# setup server block 
+-> remote proxy instellen for lisk blockchain  
 sudo nano /etc/nginx/sites-available/default  
   
 server_name brainz.lisk.bike; # managed by Certbot  

@@ -1,8 +1,8 @@
-* install nginx  
+# install nginx  
 sudo apt update  
 sudo apt install nginx  
 
-* setup ufw  
+# etup ufw  
 sudo ufw app list  
 sudo ufw allow 'Nginx Full'  
 sudo ufw allow OpenSSH  
@@ -13,13 +13,13 @@ sudo ufw status
 curl -4 icanhazip.com -> external ip  
 -> check that http welcome page is working  
   
-* setup certificate  
+# setup certificate  
   
 sudo apt-get install python-certbot-nginx  
 sudo certbot --nginx -d brainz.lisk.bike  
 -> check that https welcome page is working  
   
-* setup server block remote proxy instellen for lisk blockchain  
+# setup server block remote proxy instellen for lisk blockchain  
 sudo nano /etc/nginx/sites-available/default  
   
 server_name brainz.lisk.bike; # managed by Certbot  
@@ -39,11 +39,11 @@ server_name brainz.lisk.bike; # managed by Certbot
 sudo nginx -t  
 sudo systemctl restart nginx  
   
-* run blockchain at start  
-cd lisk.bike/blockchain
-pm2 delete blockchain
-pm2 --name blockchain start index.js
-pm2 save
-pm2 logs blockchain
-
-reboot & test
+# run blockchain at start  
+cd lisk.bike/blockchain  
+pm2 delete blockchain  
+pm2 --name blockchain start index.js  
+pm2 save  
+pm2 logs blockchain  
+  
+reboot & test  

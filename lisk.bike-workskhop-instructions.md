@@ -41,6 +41,9 @@ the command takes the name of the new account as parameter: this name is used to
 node create-account.test.js bike1
 node create-account.test.js renter`  
 
+#### what just happened?
+You created an **account** using a **passphrase**. Then you created a **custom transaction** with the **address** and **public key** from your account. Next you **signed** the transaction with the **private key** from your account. The transaction was sent to the **blockchain** using the **APIClient**. Finally you looked up the transaction on the blockchain using **lisk-explorer**.
+
 ### Register your bicycles
 Now you can let the world know that you want to share your bicycle: you do this by registering your bicycle account on the blockchain. 
 
@@ -51,6 +54,9 @@ the command takes two parameters: name of the owner account and name of the bicy
 The console shows you the characteristics of the bike as registered on the blockchain.
 
 if you want to add multiple bicycles to your fleet, you can register more bike wallets and create additionals bicycles.
+
+#### what just happened?
+You created a **custom transaction** that tagged the bicycle account. Next you **signed** the transaction with the **private key** from the bike owner account. The transaction was sent to the **blockchain** using the **APIClient**.
 
 ### Look at the blockchain
 
@@ -137,10 +143,6 @@ b. Get a list of the transactions you did at step 4 with the use of the API. Go 
 * if you leave out the name, the address of the account is used as name
 
 open the lisk explorer on your VPS by navigating to <VPS url>:6040 and find the transaction named in the output. Look at the transaction data.
-
-# what is new?
-
-You created an **account** using a **passphrase**. Then you created a **custom transaction** with the **address** and **public key** from your account. Next you **signed** the transaction with the **private key** from your account. The transaction was sent to the **blockchain** using the **APIClient**. Finally you looked up the transaction on the blockchain using **lisk-explorer**.
 
 Now use the nano editor on the VPS to explore the source code:
 

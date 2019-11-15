@@ -1,11 +1,90 @@
-# Login to the VPS  
-* ssh to lisk@vpsxx.addbrainz.org (X = 01,02,03, etc.)
+# Instructions Lisk.Bike Workshop
+
+Welcome to the step-by-step guide to using the Lisk.Bike application with Lisk Alpha SDK. This app showcases the possibilities of Lisk custom transactions in the real world.
+
+Before you can use the Lisk SDK you have to install some packages. In order to give you a flying start, we created a VPS with everything installed. 
+
+NB. Follow the Lisk tutorial [Hello World](https://lisk.io/documentation/lisk-sdk/tutorials/hello-world.html) if you want to install the software on your own pc. You **do not** have to do this for our tutorial. We did the work for you on the VPS.
+
+## 1. Log on to your pre-installed VPS instance  
+Use your terminal application to ssh into the VPS.
+
+* ssh to lisk@vpsxx.addbrainz.org (X = 01,02,03, etc.) `ssh lisk@liskX.lisk.bike`
 * user / password -> ask
 * psql password (insert in index.js) -> ask
 
+## 2. Take a look at the running blockchain process
+Your VPS is a node that runs its own instance of the Lisk.bike blockchain. You can see the new blocks being forged.
+
+command:  
+`pm2 blockchain`
+
+## 3. Get familiar with the document structure 
+The application is a combination of javascript files for the app itself and the custom transactions. You find the custom transaction files here:
+
+command  
+`cd lisk-bike/app/imports/api/lisk-blockchain/transactions`
+
+## 4. Interact with the blockchain with js scripts
+We created javascript files to use the transactions. You find these files in the directory “tests” in the directory “lisk-blockchain”.
+
+`cd lisk-bike/app/imports/api/lisk-blockchain/tests`
+
+You start with an empty setup. So follow the instructions to work through the whole flow of the system we created for lisk.bike.
+
+a. create a user wallet: the console shows you the created wallet
+
+`node create-account.test.js `
+
+b. register a bicycle: the console shows you the characteristics of the bike as registered on the blockchain.
+
+`node create-bike.test.js`
+
+c. rent a bicycle: the console shows you which wallet rented which bike
+*If you’re already renting a bike or are trying to rent a bike that is already rented, you get an error message.
+
+`node rent-bike.test.js`
+
+d. lock the rented bicycle: the console gives you a message about returning the bike
+the payment is automatically made and the remainder of the deposit comes back to the renter’s wallet.
+
+`node return-bike.test.js`
+
+## 5. Explore the source code of a custom transaction
+When you take a closer look into the custom transaction files, you see that they have their own identifier (this is called a TYPE). This helps to find the transactions on the blockchain.
+
+Use the nano editor on the VPS to explore the source code:
+`nano create-bike.js`
+
+What is the TYPE of the custom transactions that Lisk.Bike uses?
+create-bike.js :
+faucet.js :
+rent-bike.js :
+return-bike.js :
+update-bike-location.js :
+
+## 6. Find the custom transaction on the blockchain
+In the Lisk block explorer, you can investigate the transactions that get written into the blockchain.
+
+a. Find the transactions you did at step 4 in the block explorer. Go on your local machine to:
+
+`explorer.xxxxxxxxxxxxx.`
+
+Another way to explore the blockchain is to use the Lisk API to ask for information.
+
+b. Get a list of the transactions you did at step 4 with the use of the API. Go on your local machine to:
+
+`http://liskxx.lisk.bike/api/transactions`
+
+`http://liskxx.lisk.bike/api/transactions?type=<the TYPE you want to see>`
 
 
-# Navigate to the test script folder  
+-----
+
+
+
+
+## Navigate to the test script folder  
 
 `cd lisk.bike/app/imports/api/lisk-blockchain/tests`  
 

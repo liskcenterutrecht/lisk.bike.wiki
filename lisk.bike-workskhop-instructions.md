@@ -53,7 +53,7 @@ the payment is automatically made and the remainder of the deposit comes back to
 ## 5. Explore the source code of a custom transaction
 When you take a closer look into the custom transaction files, you see that they have their own identifier (this is called a TYPE). This helps to find the transactions on the blockchain.
 
-Use the nano editor on the VPS to explore the source code:
+Use the nano editor on the VPS to explore the source code:  
 `nano create-bike.js`
 
 What is the TYPE of the custom transactions that Lisk.Bike uses?

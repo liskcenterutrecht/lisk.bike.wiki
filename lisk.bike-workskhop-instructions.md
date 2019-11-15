@@ -15,14 +15,12 @@ Use your terminal application to ssh into the VPS.
 
 ## 2. Take a look at the running blockchain process
 Your VPS is a node that runs its own instance of the Lisk.bike blockchain. You can see the new blocks being forged.
-
-command:  
+  
 `pm2 blockchain`
 
 ## 3. Get familiar with the document structure 
 The application is a combination of javascript files for the app itself and the custom transactions. You find the custom transaction files here:
 
-command  
 `cd lisk-bike/app/imports/api/lisk-blockchain/transactions`
 
 ## 4. Interact with the blockchain with js scripts

@@ -9,7 +9,8 @@ NB. Follow the Lisk tutorial [Hello World](https://lisk.io/documentation/lisk-sd
 ## 1. Log on to your pre-installed VPS instance  
 Use your terminal application to ssh into the VPS.
 
-* ssh to lisk@vpsxx.addbrainz.org (X = 01,02,03, etc.) `ssh lisk@liskX.lisk.bike`
+* ssh to lisk@vpsxx.addbrainz.org (X = 01,02,03, etc.)  
+`ssh lisk@liskX.lisk.bike`
 * user / password -> ask
 * psql password (insert in index.js) -> ask
 

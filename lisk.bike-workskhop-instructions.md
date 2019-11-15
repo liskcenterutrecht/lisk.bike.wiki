@@ -27,6 +27,7 @@ Now use the nano editor on the VPS to explore the source code:
 
 `nano create-account.test.js` 
 
+For now, leave the faucet transaction alone, we will look at that later on.
 
 
 

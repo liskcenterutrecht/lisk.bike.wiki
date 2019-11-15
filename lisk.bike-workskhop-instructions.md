@@ -31,20 +31,30 @@ We created javascript files to use the transactions. You find these files in the
 
 You start with an empty setup. So follow the instructions to work through the whole flow of the system we created for lisk.bike.
 
-a. create a two wallets: one for the user that owns the bicycle, one for the bicycle. the console shows you the created wallet
+### Create wallets
 
-`node create-account.test.js owner`  
-`node create-account.test.js bike1`  
+Create three wallets: one for the user that owns the bicycle, one for the bicycle itself and one for the user that will rent the bicycle. The console shows you the created wallet
 
-b. register a bicycle: the console shows you the characteristics of the bike as registered on the blockchain.
+the command takes the name of the new account as parameter: this name is used to store your account info in a file on disk so that you don't have to remember the corresponding public and private keys and blockchain address. 
 
-the command takes two parameters: name of the owner account and name of the bicycle account
+`node create-account.test.js owner  
+node create-account.test.js bike1
+node create-account.test.js renter`  
+
+### Register your bicycles
+Now you can let the world know that you want to share your bicycle: you do this by registering your bicycle account on the blockchain. 
+
+the command takes two parameters: name of the owner account and name of the bicycle account. Use the same names that you used in the previous step.
 
 `node create-bike.test.js owner bike1`
 
+The console shows you the characteristics of the bike as registered on the blockchain.
+
 if you want to add multiple bicycles to your fleet, you can register more bike wallets and create additionals bicycles.
 
-c. now can check the bicycles that are present on the blockchain. Keep in mind that these are alle the bicycles in the ecosystem, so there might be more than just your own bikes!
+### Look at the blockchain
+
+Now you can check the bicycles that are present on the blockchain. Keep in mind that the list shows all the bicycles in the ecosystem, so there can be more than just your own bikes!
 
 `node list-bikes.test.js`
 
@@ -52,15 +62,33 @@ if you want to see more details, try
 
 `node list-bikes.test.js details`
 
-c. rent a bicycle: the console shows you which wallet rented which bike
-*If you’re already renting a bike or are trying to rent a bike that is already rented, you get an error message.
+This is also a good time to look at the accounts that you are using. Use the command below to check the owner, renter and bike accounts. Look at the account state and the transactions that have been recorded.
 
-`node rent-bike.test.js`
+`node list-account.test.js owner    
+node list-account.test.js bike1  
+node list-account.test.js renter`  
 
-d. lock the rented bicycle: the console gives you a message about returning the bike
-the payment is automatically made and the remainder of the deposit comes back to the renter’s wallet.
+### Rent a bicycle
 
-`node return-bike.test.js`
+Now it is time to rent a bicycle: use the renter account to rent one of the available bicycles. Use can use the list-bikes.test.js script to find one. Look at the rental state at the end of the lines to find available bikes.
+
+`node rent-bike.test.js renter bike1`
+
+The console shows you which wallet rented which bike. If you’re already renting a bike or are trying to rent a bike that is already rented, you get an error message.
+
+Now take another look at the accounts that you are using. Can you spot the differences?
+
+`node list-account.test.js owner    
+node list-account.test.js bike1  
+node list-account.test.js renter`  
+
+### Return the bicycle
+
+Lock the rented bicycle: using the script below. 
+
+`node return-bike.test.js bike1`
+
+The console gives you a message about returning the bike. The payment is automatically made and the remainder of the deposit comes back to the renter’s wallet. Use the list-account.test script to check the transactions.
 
 ## 5. Explore the source code of a custom transaction
 When you take a closer look into the custom transaction files, you see that they have their own identifier (this is called a TYPE). This helps to find the transactions on the blockchain.

@@ -20,6 +20,8 @@ Your VPS is a node that runs its own instance of the Lisk.bike blockchain. You c
   
 `pm2 logs blockchain`
 
+Ctr+C ends the display
+
 ## 3. Explore the source code and get familiar with the VPS
 
 The application is a combination of JavaScript files for the app itself and the custom transactions. 
@@ -31,8 +33,8 @@ The github repository is a good place to explore the project structure:
 ### Update the tutorial files
 First make sure that you have the latest version of the tutorial files:
 
-`cd ~/lisk-bike/
-git pull` 
+    cd ~/lisk-bike/
+    git pull
 
 ### Custom transactions
 On the VPS, the blockchain related files are located @ ~/lisk-bike/app/imports/api/lisk-blockchain  

@@ -20,12 +20,46 @@ Your VPS is a node that runs its own instance of the Lisk.bike blockchain. You c
   
 `pm2 logs blockchain`
 
-## 3. Get familiar with the document structure 
-The application is a combination of JavaScript files for the app itself and the custom transactions. You find the custom transaction files here:
+## 3. Explore the source code and get familiar with the VPS
 
-    cd ~/lisk-bike/app/imports/api/lisk-blockchain/transactions
+The application is a combination of JavaScript files for the app itself and the custom transactions. 
+
+The github repository is a good place to explore the project structure: 
+ 
+[https://github.com/liskcenterutrecht/lisk.bike](https://github.com/liskcenterutrecht/lisk.bike)
+
+### Update the tutorial files
+First make sure that you have the latest version of the tutorial files:
+
+`cd ~/lisk-bike/
+git pull` 
+
+### Custom transactions
+On the VPS, the blockchain related files are located @ ~/lisk-bike/app/imports/api/lisk-blockchain  
+
+You find the custom transaction files here:
+
+`cd ~/lisk-bike/app/imports/api/lisk-blockchain/transactions`
 
 To see the custom transaction types, type in `ls` to view all of them.
+
+### Local Blockchain
+
+On the VPS, a local lisk blockchain node is running: this is done in the background using the pm2 process manager: You can inspect the process by typing
+
+`pm2 show blockchain`
+
+Ctr+C ends the display
+
+Now restart the blockchain to incorperate any changes from github
+
+`pm2 restart blockchain`
+
+Also you can explore the blockchain with a local instance of the lisk explorer. Navigate to 
+
+`https://<vps name>.lisk.bike:6040`
+
+to see what happens on the blockchain.
 
 ## 4. Interact with the blockchain with JavaScripts
 
@@ -135,6 +169,6 @@ Another way to explore the blockchain is to use the Lisk API to ask for informat
 
 b. Get a list of the transactions you did at step 4 with the use of the API. Go on your local machine to:
 
-`http://liskxx.lisk.bike/api/transactions`
+`http://<vps name>.lisk.bike/api/transactions`
 
-`http://liskxx.lisk.bike/api/transactions?type=<the TYPE you want to see>`
+`http://<vps name>.lisk.bike/api/transactions?type=<the TYPE you want to see>`

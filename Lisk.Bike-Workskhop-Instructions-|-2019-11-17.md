@@ -10,7 +10,8 @@ NB. Follow the Lisk tutorial [Hello World](https://lisk.io/documentation/lisk-sd
 Use your terminal application to ssh into the VPS.
 
     ssh lisk@liskX.lisk.bike
-    # (X = 01,02,03, etc.)
+
+On the `X`, fill in your specific VPS number.
 
 Ask for the password.
 
@@ -137,25 +138,3 @@ b. Get a list of the transactions you did at step 4 with the use of the API. Go 
 `http://liskxx.lisk.bike/api/transactions`
 
 `http://liskxx.lisk.bike/api/transactions?type=<the TYPE you want to see>`
-
-____
-
-## Navigate to the test script folder  
-
-    cd lisk.bike/app/imports/api/lisk-blockchain/tests
-
-# create an account 
-* Goal: create a new user account on the lisk blockchain and fund it using a faucet transaction
-* You can track the transaction using the lisk explorer
-* The account info (passphrase, address) is saved in a file on the VPS
-
-`node create-account.test.js <yourname>`
-* if you leave out the name, the address of the account is used as name
-
-open the lisk explorer on your VPS by navigating to <VPS url>:6040 and find the transaction named in the output. Look at the transaction data.
-
-Now use the nano editor on the VPS to explore the source code:
-
-`nano create-account.test.js` 
-
-For now, leave the faucet transaction alone, we will look at that later on.

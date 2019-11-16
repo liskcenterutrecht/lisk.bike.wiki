@@ -35,7 +35,7 @@ The github repository is a good place to explore the project structure:
 ### Update the tutorial files
 First make sure that you have the latest version of the tutorial files:
 
-    cd ~/lisk-bike/
+    cd ~/lisk-bike/  
     git pull
 
 ### Custom transactions
@@ -51,7 +51,7 @@ To see the custom transaction types, type in `ls` to view all of them.
 
 On the VPS, a local lisk blockchain node is running: this is done in the background using the pm2 process manager: You can inspect the process by typing
 
-`pm2 show blockchain`
+`pm2 logs blockchain`
 
 Ctr+C ends the display
 
@@ -70,7 +70,7 @@ to see what happens on the blockchain.
 We created JavaScript files to use the transactions. You find these files in the directory “tests” in the directory “lisk-blockchain”.
 
     cd ~/lisk-bike/app/imports/api/lisk-blockchain/tests
-
+show
 You start with an empty setup. So follow the instructions to work through the whole flow of the system we created for Lisk.Bike.
 
 ### 4.1 Create wallets

@@ -61,7 +61,7 @@ Now restart the blockchain to incorperate any changes from github
 
 Also you can explore the blockchain with a local instance of the lisk explorer. Navigate to 
 
-`https://<vps name>.lisk.bike:6040`
+`http://<vps name>.lisk.bike:6040`
 
 to see what happens on the blockchain.
 

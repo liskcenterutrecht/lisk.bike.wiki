@@ -15,7 +15,7 @@ On the `X`, fill in your specific VPS number.
 
 Ask for the password.
 
-Please do not update the VPS !!!
+**Please do not update the VPS !!!**
 
 ## 2. Take a look at the running blockchain process
 Your VPS is a node that runs its own instance of the Lisk.bike blockchain. You can see the new blocks being forged.

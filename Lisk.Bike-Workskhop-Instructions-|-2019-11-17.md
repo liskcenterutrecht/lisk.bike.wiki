@@ -35,7 +35,7 @@ We created JavaScript files to use the transactions. You find these files in the
 
 You start with an empty setup. So follow the instructions to work through the whole flow of the system we created for Lisk.Bike.
 
-### Create wallets
+### 4.1 Create wallets
 
 Create three wallets: one for the user that owns the bicycle, one for the bicycle itself and one for the user that will rent the bicycle. The console shows you the created wallet.
 
@@ -53,7 +53,7 @@ The command takes the name of the new account as parameter: This name is used to
 - The transaction was sent to the **blockchain** using the **APIClient**.
 - Finally you looked up the transaction on the blockchain using **lisk-explorer**.
 
-### Register your bicycles
+### 4.2 Register your bicycles
 
 Now you can let the world know that you want to share your bicycle: You do this by registering your bicycle account on the blockchain. 
 
@@ -71,7 +71,7 @@ If you want to add multiple bicycles to your fleet, you can register more bike w
 - Next you **signed** the transaction with the **private key** from the bike owner account.
 - The transaction was sent to the **blockchain** using the **APIClient**.
 
-### Look at the blockchain
+### 4.3 Look at the blockchain
 
 Now you can check the bicycles that are present on the blockchain. Keep in mind that the list shows all the bicycles in the ecosystem, so there can be more than just your own bikes!
 
@@ -87,7 +87,7 @@ This is also a good time to look at the accounts that you are using. Use the com
     node list-account.test.js bike1
     node list-account.test.js renter
 
-### Rent a bicycle
+### 4.4 Rent a bicycle
 
 Now it is time to rent a bicycle: Use the renter account to rent one of the available bicycles. Use can use the list-bikes.test.js script to find one. Look at the rental state at the end of the lines to find available bikes.
 
@@ -101,7 +101,7 @@ Now take another look at the accounts that you are using. Can you spot the diffe
     node list-account.test.js bike1
     node list-account.test.js renter
 
-### Return the bicycle
+### 4.4 Return the bicycle
 
 Lock the rented bicycle using the script below. 
 

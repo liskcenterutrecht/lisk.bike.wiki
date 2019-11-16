@@ -149,6 +149,10 @@ The console gives you a message about returning the bike. The payment is automat
 
 ## 5. Explore the source code of a custom transaction
 
+Now let take a look at the internals. 'cd' to the transactions folder:
+
+`cd ~/lisk-bike/app/imports/api/lisk-blockchain/transactions`
+
 When you take a closer look into the custom transaction files, you see that they have their own identifier (this is called a TYPE). This helps to find the transactions on the blockchain.
 
 Use the nano editor on the VPS to explore the source code:  

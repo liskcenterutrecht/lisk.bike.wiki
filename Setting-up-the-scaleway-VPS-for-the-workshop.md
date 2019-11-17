@@ -31,10 +31,10 @@ npm start
 * create new user wallet  
   
 ### install ratom for editing in atom via ssh  
-`curl -o /usr/local/bin/rmate https://raw.githubusercontent.com/aurora/rmate/master/rmate  
+curl -o /usr/local/bin/rmate https://raw.githubusercontent.com/aurora/rmate/master/rmate  
 sudo curl -o /usr/local/bin/rmate https://raw.githubusercontent.com/aurora/rmate/master/rmate  
 sudo chmod +x /usr/local/bin/rmate  
-sudo mv /usr/local/bin/rmate /usr/local/bin/ratom  `
+sudo mv /usr/local/bin/rmate /usr/local/bin/ratom  
   
 ### change password for VPS image (prevent prev candidates from messing with new VPS-es)   
 

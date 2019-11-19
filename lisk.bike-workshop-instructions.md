@@ -9,9 +9,7 @@ NB. Follow the Lisk tutorial [Hello World](https://lisk.io/documentation/lisk-sd
 ## 1. Log on to your pre-installed VPS instance  
 Use your terminal application to ssh into the VPS.
 
-    ssh lisk@liskX.lisk.bike
-
-On the `X`, fill in your specific VPS number.
+    ssh lisk@your.server
 
 Ask for the password.
 

@@ -8,18 +8,3 @@ pm2 save
 pm2 startup  
 -> execute generated commandline  
 reboot & test  
-
-# 20191202 - demo LCU
-(used V3 image to create new node "apollo.lisk.bike")  
-- git pull not working because of locally modified files  
-
-Add the following to your ssh config to enable auto login lisk user and ratom  
-``` 
-Host apollo.lisk.bike hades.lisk.bike  
-  RemoteForward 52698 localhost:52698  
-  ServerAliveInterval 240  
-  user lisk  
-```
-
-
-

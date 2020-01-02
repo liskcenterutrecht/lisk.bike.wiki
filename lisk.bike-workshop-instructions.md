@@ -2,18 +2,11 @@
 
 Welcome to the step-by-step guide to using the Lisk.Bike application with Lisk Alpha SDK. This app showcases the possibilities of Lisk custom transactions in the real world.
 
-Before you can use the Lisk SDK you have to install some packages. In order to give you a flying start, we created a VPS with everything installed. 
+Before you can use the Lisk SDK you have to install some packages. Follow the Lisk tutorial [Hello World](https://lisk.io/documentation/lisk-sdk/tutorials/hello-world.html) if you want to install the software on your own pc.
 
-NB. Follow the Lisk tutorial [Hello World](https://lisk.io/documentation/lisk-sdk/tutorials/hello-world.html) if you want to install the software on your own pc. You **do not** have to do this for our tutorial. We did the work for you on the VPS.
+## 1. Install all dependencies.
 
-## 1. Log on to your pre-installed VPS instance  
-Use your terminal application to ssh into the VPS.
-
-    ssh lisk@your.server
-
-Ask for the password.
-
-**Please do not update the VPS !!!**
+A good tutorial might follow here. Otherwise, just follow the 'Hello world' link as mentioned above.
 
 ## 2. Take a look at the running blockchain process
 Your VPS is a node that runs its own instance of the Lisk.bike blockchain. You can see the new blocks being forged.

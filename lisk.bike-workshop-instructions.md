@@ -61,6 +61,16 @@ Also you can explore the blockchain with a local instance of the lisk explorer. 
 
 to see what happens on the blockchain.
 
+### Start with a clean blockchain
+
+If at any point in this tutorial you want to reset the blockchain (remove added bikes and transactions), you can use the following commands:
+
+    pm2 stop blockchain
+    sudo -u postgres psql -c "drop database lisk;"
+    sudo -u postgres psql -c "show data_directory;"
+    sudo service postgresql start
+    pm2 start blockchain
+
 ## 4. Interact with the blockchain with JavaScripts
 
 We created JavaScript files to use the transactions. You find these files in the directory “tests” in the directory “lisk-blockchain”.

@@ -75,7 +75,8 @@ save the changes with ctrl-X, yes, overwite existing file
 If at any point in this tutorial you want to reset the blockchain (remove added bikes and transactions), you can use the following commands:
 
     pm2 stop blockchain
-    sudo -u postgres psql -c "drop database lisk;"
+    sudo -u postgres psql -c "DROP DATABASE lisk_dev;"
+    sudo -u postgres psql -c "CREATE DATABASE lisk_dev OWNER lisk";
     pm2 start blockchain
     rm ~/lisk-bike/app/imports/api/lisk-blockchain/tests/accounts/*.json
 

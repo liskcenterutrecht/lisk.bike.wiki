@@ -70,6 +70,7 @@ If at any point in this tutorial you want to reset the blockchain (remove added 
     sudo -u postgres psql -c "show data_directory;"
     sudo service postgresql start
     pm2 start blockchain
+    rm app/imports/api/lisk-blockchain/tests/accounts/*.json
 
 ## 4. Interact with the blockchain with JavaScripts
 

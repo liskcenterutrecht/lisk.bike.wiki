@@ -38,3 +38,32 @@ sudo mv /usr/local/bin/rmate /usr/local/bin/ratom
   
 ### change password for VPS image (prevent prev candidates from messing with new VPS-es)   
 
+== 20200302 - getting the brainz.lisk.bike server on-line again
+
+### problem 1: disk full
+can't start postgresql because the disk is 100% full  
+df -h -> /dev/vda1 -> 100%  
+
+deleted lisk log files   
+pm2 stop blockchain
+sudo su  
+rm /home/lisk/logs/devnet/*.log  
+exit
+pm start blockchain
+
+reboot  
+postgre sql should now start again
+
+### problem 2: certificate expired
+pm2 stop blockchain  
+sudo certbot --nginx -d brainz.lisk.bike  
+pm2 start blockchain  
+sudo certbot renew --dry-run  
+
+-> test  
+
+### reset blockchain to zero state
+
+### TODO
+setup log rotation for lisk -> https://lisk.io/documentation/lisk-core/configuration.html  
+

@@ -61,7 +61,7 @@ to see what happens on the blockchain.
 We created JavaScript files to use the transactions. You find these files in the directory “tests” in the directory “lisk-blockchain”.
 
     cd ~/lisk-bike/app/imports/api/lisk-blockchain/tests
-show
+
 You start with an empty setup. So follow the instructions to work through the whole flow of the system we created for Lisk.Bike.
 
 ### 4.1 Create wallets

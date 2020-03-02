@@ -29,6 +29,11 @@ First make sure that you have the latest version of the tutorial files:
     cd ~/lisk-bike/  
     git pull
 
+If this gives you an overwrite error, please use these commands:
+
+    git fetch --all  
+    git reset --hard origin/master  
+
 ### Custom transactions
 On the VPS, the blockchain related files are located @ ~/lisk-bike/app/imports/api/lisk-blockchain  
 

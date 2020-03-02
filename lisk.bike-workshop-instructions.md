@@ -61,6 +61,15 @@ Also you can explore the blockchain with a local instance of the lisk explorer. 
 
 to see what happens on the blockchain.
 
+
+For this tutorial, we will use this local blockchain to do all transactions. This is set up using the node enviroment settings. For this you have to edit the file .ENV and change the HTTP_HOST setting to point to your local node:
+
+    nano .env
+    change HTTP_HOST=brainz.lisk.bike
+    to HTTP_HOST=<your vps name>.lisk.bike
+
+save the changes with ctrl-X, yes, overwite existing file
+
 ### Start with a clean blockchain
 
 If at any point in this tutorial you want to reset the blockchain (remove added bikes and transactions), you can use the following commands:
@@ -68,7 +77,7 @@ If at any point in this tutorial you want to reset the blockchain (remove added 
     pm2 stop blockchain
     sudo -u postgres psql -c "drop database lisk;"
     pm2 start blockchain
-    rm app/imports/api/lisk-blockchain/tests/accounts/*.json
+    rm ~/lisk-bike/app/imports/api/lisk-blockchain/tests/accounts/*.json
 
 ## 4. Interact with the blockchain with JavaScripts
 

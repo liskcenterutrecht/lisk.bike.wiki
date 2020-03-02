@@ -118,7 +118,7 @@ This is also a good time to look at the accounts that you are using. Use the com
 
 ### 4.4 Rent a bicycle
 
-Now it is time to rent a bicycle: Use the renter account to rent one of the available bicycles. Use can use the list-bikes.test.js script to find one. Look at the rental state at the end of the lines to find available bikes.
+Now it is time to rent a bicycle: Use the renter account to rent one of the available bicycles. You can use the list-bikes.test.js script to find one. Look at the rental state at the end of the lines to find available bikes.
 
     node rent-bike.test.js renter bike1
 
